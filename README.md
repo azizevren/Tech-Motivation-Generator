@@ -5,7 +5,7 @@ Ein interaktives Web-Projekt, das zufällige Motivationssprüche für Entwickler
 ## 🎯 Über das Projekt
 Dieses Projekt wurde entwickelt, um grundlegende Konzepte der Webentwicklung zu vertiefen. Es demonstriert die Interaktion zwischen **HTML**, **CSS** und **JavaScript**. Bei jedem Klick auf den Button wird nicht nur ein neuer Spruch geladen, sondern auch das Farbschema der gesamten Seite zufällig angepasst.
 
-🔗 **Live Demo:** [Hier klicken] (Hier kannst du später den Link einfügen, wenn du GitHub Pages aktivierst)
+🔗 **Live Demo:** [https://azizevren.github.io/Tech-Motivation-Generator/] 
 
 ## 🛠 Technologien
 * **HTML5:** Struktur der Anwendung.
